@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Esta ontología está DEPRECADA** desde noviembre de 2026 y ya no se mantiene.
+> Ha sido sustituida por la **[Ontología EDINT de Censo de Locales](https://edint.es/def/censo-locales)** ([repositorio](https://github.com/EDINT-Ontologia/edint-ontologia-censo-locales)), desarrollada en el Espacio de Datos de Territorios Inteligentes (EDINT) promovido por la FEMP.
+> Las URIs `http://vocab.ciudadesabiertas.es/def/comercio/tejido-comercial#` (tejido comercial) se mantienen por compatibilidad, pero se recomienda usar la nueva ontología en nuevas publicaciones y migrar los datos existentes.
+>
+> **This ontology is DEPRECATED** and no longer maintained. It has been superseded by the [EDINT Commercial Premises Census ontology](https://edint.es/def/censo-locales).
+
 # comercio-censo-locales
 Este vocabulario ha sido desarrollado en el contexto de la actuación sobre datos abiertos del proyecto [Plataforma de Gobierno Abierto, Colaborativa e Interoperable](http://www.red.es/redes/es/que-hacemos/ciudades-inteligentes/proyectos-en-ciudades), de la [II Convocatoria de Ciudades Inteligentes](https://perfilcontratante.red.es/perfilcontratante/busqueda/DetalleLicitacionesDefault.action?idLicitacion=6707&visualizar=0) del [Ministerio de Economía](http://www.mineco.gob.es/) y Empresa lanzada a través de la [Entidad Pública Empresarial Red.es](http://www.red.es/) adscrita a la [Secretaría de Estado de Avance Digital de dicho Ministerio](http://www.mineco.gob.es/portal/site/mineco/avancedigital).
 
